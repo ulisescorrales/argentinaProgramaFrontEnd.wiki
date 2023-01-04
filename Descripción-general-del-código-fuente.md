@@ -14,4 +14,4 @@ Cada sección posee un componente para:
 
 Para acceder a la información no se requiere de autenticación, para acceder a las opciones de edición es necesario loguearse. Para acceder a los mensajes recibidos en la página también es necesario loguearse.
 
-Link deploy: https://argentina-programa-front-c1a2f.web.app/
+Link deploy: https://argentina-programa-front-c1a2f.web.app/ (puede que el backend tarde 5 minutos en inicializarse)
