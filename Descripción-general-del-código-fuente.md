@@ -1,5 +1,3 @@
-Descripción general del código fuente
-
 La página se divide en las secciones:
 -Cabecera
 -Acerca de (datos personales)
